@@ -414,6 +414,7 @@ Skor total diperoleh dari seluruh jawaban responden pada 10 item pernyataan yang
 Berdasarkan hasil analisis statistik deskriptif, diperoleh bahwa skor pemanfaatan Artificial Intelligence (AI) memiliki nilai minimum sebesar 30 dan maksimum sebesar 50, dengan nilai rata-rata sebesar 39.60. Nilai median sebesar 40 menunjukkan bahwa setengah dari responden memiliki skor di atas dan di bawah nilai tersebut. Nilai standar deviasi sebesar 5.69 menunjukkan bahwa variasi data tergolong sedang, sehingga tingkat pemanfaatan AI antar mahasiswa tidak terlalu menyebar jauh dari rata-rata. Secara umum, hasil ini menunjukkan bahwa pemanfaatan AI oleh mahasiswa Program Studi Statistika berada pada kategori sedang hingga tinggi.
 ### Histogram Skor Tingkat Pemanfaatan Artificial Inteligence (AI)
 Histogram dibawah menggambarkan distribusi skor total tingkat pemanfaatan 
+![image](https://github.com/cokordedewi02-star/TWO-STAGE-CLUSTER-SAMPLING-DESIGN/blob/main/HISTROGRAM%20TINGKAT%20PEMANFAATAN%20AI.png?raw=true)
 ### Pembobotan Sampel
 Perhitungan bobot dilakukan untuk mengoreksi perbedaan peluang pemilihan pada setiap cluster dalam desain Cluster Sampling Dua Tahap, sehingga setiap responden dapat mewakili populasi secara proporsional dalam analisis. Bobot ini digunakan agar hasil estimasi yang diperoleh lebih representatif terhadap kondisi populasi sebenarnya.
 #### Hasil Perhitungan Peluang dan Bobot
